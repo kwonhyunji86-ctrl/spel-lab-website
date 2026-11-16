@@ -69,7 +69,7 @@ const GALLERY_DATA = {
     { folder: "2026. 05. 12. 스승의 날", count: 4 },
     { folder: "2026. 05. 13. - 05. 15. 한국공업화학회 봄 총회", count: 4 },
     { folder: "2026. 05. 24. 상준 결혼식", count: 3 },
-    { folder: "2026. 07. 20. - 2026. 07. 23. KIChE 공정시스템 여름학교 및 하계 심포지엄 및 교수님 생신", count: 5, exts: { 1: "gif" } },
+    { folder: "2026. 07. 20. - 07. 23. KIChE 공정시스템 여름학교 및 하계 심포지엄 및 교수님 생신", count: 5, exts: { 1: "gif" } },
     { folder: "2026. 07. 28. 세미나", count: 2 },
     { folder: "2026. 07. 29. 제1회 스펠 영화 관람회", count: 2 },
     { folder: "2026. 08. 18. 제2회 스펠 영화 관람회", count: 2 },
@@ -80,6 +80,7 @@ const GALLERY_DATA = {
     { folder: "2026. 09. 29. 세미나", count: 2 },
     { folder: "2026. 10. 06. - 10. 08. 한국화학공학회 가을 총회", count: 4 },
     { folder: "2026. 10. 27. 세미나", count: 2 },
+    { folder: "2026. 11. 07. - 11. 13. AIChE 2026 Annual Meeting", count: 8 },
   ],
   2025: [
     { folder: "2025. 02. 14. 학위수여식", count: 16, exts: { 4: "png" } },
