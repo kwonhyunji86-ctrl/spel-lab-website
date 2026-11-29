@@ -150,6 +150,21 @@
       <div class="project-list">
 
         <div class="card clickable" role="button" tabindex="0"
+             onclick="document.getElementById('dlg-proj-sdi-thermal-runaway').showModal()" onkeydown="if(event.key==='Enter')this.click()">
+          <span class="tag">삼성SDI</span>
+          <h3>온도감응 자가방전 기반 TR 억제 및 열 매스 방출 복합제어 기반 TP 차단</h3>
+        </div>
+        <dialog id="dlg-proj-sdi-thermal-runaway" class="member-dialog">
+          <button class="dialog-close" onclick="this.closest('dialog').close()">✕</button>
+          <h3>온도감응 자가방전 기반 TR 억제 및 열 매스 방출 복합제어 기반 TP 차단</h3>
+          <ul class="dialog-focus">
+            <li class="dialog-en-title">Suppression of Thermal Runaway (TR) using Temperature-Responsive Self-Discharge and Mitigation of Thermal Propagation (TP) via Integrated Control of Thermal Mass Release</li>
+            <li><span class="focus-label">지원기관</span> &mdash; 삼성SDI</li>
+            <li><span class="focus-label">수행기간</span> &mdash; 2026.07&ndash;2027.06</li>
+          </ul>
+        </dialog>
+
+        <div class="card clickable" role="button" tabindex="0"
              onclick="document.getElementById('dlg-proj-syngas-pathway').showModal()" onkeydown="if(event.key==='Enter')this.click()">
           <span class="tag">HD현대오일뱅크</span>
           <h3>합성가스 전환 경로별 타당성 검토</h3>
