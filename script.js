@@ -81,7 +81,7 @@ const GALLERY_DATA = {
     { folder: "2026. 10. 06. - 10. 08. 한국화학공학회 가을 총회", count: 4 },
     { folder: "2026. 10. 27. 세미나", count: 2 },
     { folder: "2026. 11. 07. - 11. 13. AIChE 2026 Annual Meeting", count: 8 },
-    { folder: "2026. 12. 03. - 12. 06. ISChE 2026 Annual Meeting", count: 6 },
+    { folder: "2026. 12. 03. - 12. 06. ISChE 2026 Annual Meeting", count: 7 },
   ],
   2025: [
     { folder: "2025. 02. 14. 학위수여식", count: 16, exts: { 4: "png" } },
